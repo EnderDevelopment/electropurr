@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 32" shape-rendering="crispEdges">
+  <!-- Minecraft skin layout 64x32: head (8x8), body/limbs panels -->
+  <rect width="64" height="32" fill="#2a2f3a"/>
+
+  <!-- ============ HEAD (top face) 8..16 x 0..8 ============ -->
+  <rect x="8" y="0" width="8" height="8" fill="#6e7484"/>
+  <rect x="10" y="2" width="2" height="2" fill="#8a90a0"/>
+  <rect x="13" y="5" width="2" height="2" fill="#585d6b"/>
+
+  <!-- HEAD (bottom face) -->
+  <rect x="16" y="0" width="8" height="8" fill="#4a4f5c"/>
+
+  <!-- HEAD (right face) 0..8 x 8..16 -->
+  <rect x="0" y="8" width="8" height="8" fill="#7b8294"/>
+  <rect x="1" y="10" width="1" height="4" fill="#39e6d4"/>
+
+  <!-- HEAD (front face) 8..16 x 8..16 : teal visor over cat muzzle -->
+  <rect x="8" y="8" width="8" height="8" fill="#7b8294"/>
+  <!-- teal visor band -->
+  <rect x="8" y="10" width="8" height="2" fill="#0f6f66"/>
+  <rect x="8" y="10" width="8" height="1" fill="#39e6d4"/>
+  <!-- visor glow highlights -->
+  <rect x="9" y="10" width="1" height="1" fill="#b7fff6"/>
+  <rect x="13" y="10" width="1" height="1" fill="#b7fff6"/>
+  <!-- cat muzzle + whiskers -->
+  <rect x="11" y="13" width="2" height="1" fill="#e8918f"/>
+  <rect x="9" y="12" width="1" height="1" fill="#cdd3e0"/>
+  <rect x="14" y="12" width="1" height="1" fill="#cdd3e0"/>
+  <rect x="10" y="15" width="4" height="1" fill="#585d6b"/>
+
+  <!-- HEAD (left face) 16..24 x 8..16 -->
+  <rect x="16" y="8" width="8" height="8" fill="#6e7484"/>
+  <rect x="22" y="10" width="1" height="4" fill="#39e6d4"/>
+
+  <!-- HEAD (back face) 24..32 x 8..16 -->
+  <rect x="24" y="8" width="8" height="8" fill="#6e7484"/>
+  <rect x="26" y="11" width="4" height="2" fill="#39e6d4"/>
+  <rect x="27" y="11" width="2" height="1" fill="#0f6f66"/>
+
+  <!-- ============ HAT LAYER (front) 40..48 x 8..16 : cat ears + visor rim ============ -->
+  <rect x="40" y="8" width="8" height="8" fill="#1c212b"/>
+  <!-- ears -->
+  <rect x="41" y="8" width="2" height="2" fill="#39e6d4"/>
+  <rect x="45" y="8" width="2" height="2" fill="#39e6d4"/>
+  <!-- visor rim -->
+  <rect x="40" y="10" width="8" height="1" fill="#12a89b"/>
+
+  <!-- HAT layer (top) 40..48 x 0..8 : ear tops -->
+  <rect x="40" y="0" width="8" height="8" fill="#1c212b"/>
+  <rect x="41" y="0" width="2" height="1" fill="#39e6d4"/>
+  <rect x="45" y="0" width="2" height="1" fill="#39e6d4"/>
+
+  <!-- ============ BODY (front) 20..28 x 16..24 : sci-fi chest armour ============ -->
+  <rect x="20" y="16" width="8" height="12" fill="#3a4152"/>
+  <!-- chest plate -->
+  <rect x="21" y="17" width="6" height="6" fill="#565f75"/>
+  <rect x="22" y="18" width="4" height="2" fill="#12a89b"/>
+  <rect x="23" y="18" width="1" height="2" fill="#39e6d4"/>
+  <!-- power core -->
+  <rect x="23" y="21" width="2" height="2" fill="#0f6f66"/>
+  <rect x="23" y="21" width="1" height="1" fill="#b7fff6"/>
+  <!-- belt -->
+  <rect x="20" y="25" width="8" height="2" fill="#1c212b"/>
+  <rect x="23" y="25" width="2" height="2" fill="#39e6d4"/>
+
+  <!-- BODY (back) 32..40 x 16..24 -->
+  <rect x="32" y="16" width="8" height="12" fill="#333a49"/>
+  <rect x="34" y="18" width="4" height="4" fill="#565f75"/>
+  <rect x="35" y="19" width="2" height="2" fill="#39e6d4"/>
+  <!-- tail marking on back -->
+  <rect x="35" y="24" width="2" height="4" fill="#6e7484"/>
+
+  <!-- BODY (right side) 16..20 x 20..28 -->
+  <rect x="16" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="17" y="22" width="2" height="2" fill="#565f75"/>
+
+  <!-- BODY (left side) 28..32 x 20..28 -->
+  <rect x="28" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="29" y="22" width="2" height="2" fill="#565f75"/>
+
+  <!-- ============ RIGHT ARM (front) 44..48 x 20..24 ============ -->
+  <rect x="44" y="20" width="4" height="12" fill="#3a4152"/>
+  <!-- shoulder pauldron -->
+  <rect x="44" y="20" width="4" height="3" fill="#565f75"/>
+  <rect x="44" y="20" width="4" height="1" fill="#12a89b"/>
+  <!-- gauntlet -->
+  <rect x="44" y="28" width="4" height="3" fill="#1c212b"/>
+  <rect x="45" y="29" width="2" height="1" fill="#39e6d4"/>
+
+  <!-- RIGHT ARM (top) -->
+  <rect x="44" y="16" width="4" height="4" fill="#565f75"/>
+  <!-- RIGHT ARM (bottom) -->
+  <rect x="48" y="16" width="4" height="4" fill="#1c212b"/>
+  <!-- RIGHT ARM (back) 52..56 x 20..24 -->
+  <rect x="52" y="20" width="4" height="12" fill="#333a49"/>
+  <rect x="52" y="20" width="4" height="3" fill="#4c5468"/>
+  <rect x="52" y="28" width="4" height="3" fill="#1c212b"/>
+  <!-- RIGHT ARM (right side) 40..44 x 20..24 -->
+  <rect x="40" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="40" y="20" width="4" height="3" fill="#4c5468"/>
+  <rect x="40" y="28" width="4" height="3" fill="#1c212b"/>
+  <!-- RIGHT ARM (left side) 48..52 x 20..24 -->
+  <rect x="48" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="48" y="20" width="4" height="3" fill="#4c5468"/>
+  <rect x="48" y="28" width="4" height="3" fill="#1c212b"/>
+  <!-- RIGHT ARM (inner top) 36..40 x 16..20 -->
+  <rect x="36" y="16" width="4" height="4" fill="#4c5468"/>
+
+  <!-- ============ LEFT ARM (front) 36..40 x 20..24 ============ -->
+  <rect x="36" y="20" width="4" height="12" fill="#3a4152"/>
+  <rect x="36" y="20" width="4" height="3" fill="#565f75"/>
+  <rect x="36" y="20" width="4" height="1" fill="#12a89b"/>
+  <rect x="36" y="28" width="4" height="3" fill="#1c212b"/>
+  <rect x="37" y="29" width="2" height="1" fill="#39e6d4"/>
+
+  <!-- LEFT ARM (top) 36..40 x 12..16 -->
+  <rect x="36" y="12" width="4" height="4" fill="#565f75"/>
+  <!-- LEFT ARM (bottom) 40..44 x 12..16 -->
+  <rect x="40" y="12" width="4" height="4" fill="#1c212b"/>
+  <!-- LEFT ARM (back) 48..52 x 12..16 -->
+  <rect x="48" y="12" width="4" height="12" fill="#333a49"/>
+  <rect x="48" y="12" width="4" height="3" fill="#4c5468"/>
+  <rect x="48" y="20" width="4" height="3" fill="#1c212b"/>
+  <!-- LEFT ARM (right side) 52..56 x 12..16 -->
+  <rect x="52" y="12" width="4" height="12" fill="#2c3340"/>
+  <rect x="52" y="12" width="4" height="3" fill="#4c5468"/>
+  <rect x="52" y="20" width="4" height="3" fill="#1c212b"/>
+  <!-- LEFT ARM (left side) 44..48 x 12..16 -->
+  <rect x="44" y="12" width="4" height="12" fill="#2c3340"/>
+  <rect x="44" y="12" width="4" height="3" fill="#4c5468"/>
+  <rect x="44" y="20" width="4" height="3" fill="#1c212b"/>
+
+  <!-- ============ RIGHT LEG (front) 4..8 x 20..24 : armoured boot ============ -->
+  <rect x="4" y="20" width="4" height="12" fill="#333a49"/>
+  <!-- knee plate -->
+  <rect x="4" y="24" width="4" height="2" fill="#565f75"/>
+  <rect x="4" y="24" width="1" height="2" fill="#39e6d4"/>
+  <!-- boot -->
+  <rect x="4" y="29" width="4" height="3" fill="#1c212b"/>
+  <rect x="4" y="29" width="4" height="1" fill="#12a89b"/>
+
+  <!-- RIGHT LEG (top) -->
+  <rect x="4" y="16" width="4" height="4" fill="#4c5468"/>
+  <!-- RIGHT LEG (bottom) -->
+  <rect x="8" y="16" width="4" height="4" fill="#0f6f66"/>
+  <!-- RIGHT LEG (back) 12..16 x 20..24 -->
+  <rect x="12" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="12" y="24" width="4" height="2" fill="#4c5468"/>
+  <rect x="12" y="29" width="4" height="3" fill="#1c212b"/>
+  <!-- RIGHT LEG (right side) 0..4 x 20..24 -->
+  <rect x="0" y="20" width="4" height="12" fill="#2a303c"/>
+  <rect x="0" y="29" width="4" height="3" fill="#1c212b"/>
+  <!-- RIGHT LEG (left side) 8..12 x 20..24 -->
+  <rect x="8" y="20" width="4" height="12" fill="#2a303c"/>
+  <rect x="8" y="29" width="4" height="3" fill="#1c212b"/>
+
+  <!-- ============ LEFT LEG (front) 20..24 x 20..24 ============ -->
+  <rect x="20" y="20" width="4" height="12" fill="#333a49"/>
+  <rect x="20" y="24" width="4" height="2" fill="#565f75"/>
+  <rect x="23" y="24" width="1" height="2" fill="#39e6d4"/>
+  <rect x="20" y="29" width="4" height="3" fill="#1c212b"/>
+  <rect x="20" y="29" width="4" height="1" fill="#12a89b"/>
+
+  <!-- LEFT LEG (top) 20..24 x 16..20 -->
+  <rect x="20" y="16" width="4" height="4" fill="#4c5468"/>
+  <!-- LEFT LEG (bottom) 24..28 x 16..20 -->
+  <rect x="24" y="16" width="4" height="4" fill="#0f6f66"/>
+  <!-- LEFT LEG (back) 28..32 x 20..24 -->
+  <rect x="28" y="20" width="4" height="12" fill="#2c3340"/>
+  <rect x="28" y="29" width="4" height="3" fill="#1c212b"/>
+  <!-- LEFT LEG (right side) 16..20 x 20..24 -->
+  <rect x="16" y="20" width="4" height="12" fill="#2a303c"/>
+  <rect x="16" y="29" width="4" height="3" fill="#1c212b"/>
+  <!-- LEFT LEG (left side) 24..28 x 20..24 -->
+  <rect x="24" y="20" width="4" height="12" fill="#2a303c"/>
+  <rect x="24" y="29" width="4" height="3" fill="#1c212b"/>
+
+  <!-- ============ OVERLAY LAYER (second skin layer, right half 32..64) ============ -->
+  <!-- hat front extra: visor glow edges -->
+  <rect x="55" y="10" width="3" height="2" fill="#39e6d4"/>
+  <!-- body front overlay: armour trim -->
+  <rect x="53" y="17" width="3" height="6" fill="#565f75"/>
+  <rect x="54" y="19" width="1" height="3" fill="#39e6d4"/>
+  <!-- jacket sleeves overlay -->
+  <rect x="49" y="20" width="3" height="7" fill="#4c5468"/>
+  <rect x="45" y="12" width="3" height="7" fill="#4c5468"/>
+  <!-- pants overlay -->
+  <rect x="37" y="20" width="3" height="9" fill="#3a4152"/>
+  <rect x="41" y="20" width="3" height="9" fill="#3a4152"/>
+  <rect x="37" y="29" width="3" height="3" fill="#1c212b"/>
+  <rect x="41" y="29" width="3" height="3" fill="#1c212b"/>
+</svg>
